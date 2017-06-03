@@ -22,12 +22,14 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 ### Listagem de Todos os Amigos
 
 **Resource URL**
+
 `GET http://localhost:8080/api/v1/friends`
 
 **Parâmetros**
   - nenhum
 
 **Exemplo de Requisição**
+
 `http://localhost:8080/api/v1/friends``
 
 **Exemplo de Resposta**
@@ -54,14 +56,18 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 ### Listar um Amigo
 
 **Resource URL**
+
 `GET http://localhost:8080/api/v1/friends`
 
 **Parâmetros**
-  **- id** Obrigatório.
+
+  - **id** Obrigatório.
+
            id usado para busca do Amigo no banco de dados.
 
 **Exemplo de Requisição**
-`http://localhost:8080/api/v1/friends/10``
+
+`http://localhost:8080/api/v1/friends/10`
 
 **Exemplo de Resposta**
 ```
