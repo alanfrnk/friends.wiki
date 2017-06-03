@@ -88,24 +88,17 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 
 **Parâmetros**
 
-  - **id** Obrigatório.
+  - **id** Obrigatório: Id usado para busca do Amigo no banco de dados.
 
-           id usado para busca do Amigo no banco de dados.
-  - **name** Obrigatório.
+  - **name** Obrigatório: Nome do amigo.
 
-           Nome do amigo.
-  - **email** Opcional.
+  - **email** Opcional: Email do amigo.
 
-           Email do amigo.
-  - **birthDate** Obrigatório.
+  - **birthDate** Obrigatório: Data de nascimento do amigo.
 
-           Data de nascimento do amigo.
-  - **profileLink** Opcional.
-             
-           URL do perfil do Facebook do amigo.
-  - **profileImage** Opcional.
-             
-           URL da foto do perfil do Facebook do amigo.
+  - **profileLink** Opcional: URL do perfil do Facebook do amigo.
+
+  - **profileImage** Opcional: URL da foto do perfil do Facebook do amigo.
 
 **Exemplo de Requisição**
 
@@ -126,20 +119,17 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 
 **Parâmetros**
 
-  - **id** Obrigatório.
-           id usado para busca do Amigo no banco de dados.
-  - **name** Obrigatório.
-           Nome do amigo.
-  - **email** Opcional.
-           Email do amigo.
-  - **birthDate** Obrigatório.
-           Data de nascimento do amigo.
-  - **profileLink** Opcional.
-            
-           URL do perfil do Facebook do amigo.
-  - **profileImage** Opcional.
-             
-           URL da foto do perfil do Facebook do amigo.
+  - **id** Obrigatório: id usado para busca do Amigo no banco de dados.
+
+  - **name** Obrigatório: Nome do amigo.
+
+  - **email** Opcional: Email do amigo.
+
+  - **birthDate** Obrigatório: Data de nascimento do amigo.
+
+  - **profileLink** Opcional: URL do perfil do Facebook do amigo.
+
+  - **profileImage** Opcional: URL da foto do perfil do Facebook do amigo.
 
 **Exemplo de Requisição**
 
