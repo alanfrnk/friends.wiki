@@ -115,7 +115,7 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 
 **Parâmetros**
 
-  - **id** Obrigatório: id usado para busca do Amigo no banco de dados.
+  - **id** Obrigatório: id usado para busca do Amigo a ser editado.
 
   - **name** Obrigatório: Nome do amigo.
 
@@ -147,8 +147,136 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 
 **Parâmetros**
 
-  - **id** Obrigatório: Id usado para busca do Amigo no banco de dados.
+  - **id** Obrigatório: Id usado para busca do Amigo a ser excluído.
 
 **Exemplo de Requisição**
 
 `http://localhost:8080/api/v1/friends/10`
+
+## Posts
+Permite acessar a lista de mensagens e incluir, editar ou deletar um registro.
+
+### Listagem de Todos as Mensagens
+
+**Resource URL**
+
+`GET http://localhost:8080/api/v1/posts`
+
+**Parâmetros**
+  - nenhum
+
+**Exemplo de Requisição**
+
+`http://localhost:8080/api/v1/posts`
+
+**Exemplo de Resposta**
+```
+[
+      {
+      "friendReceiver": 11,
+      "friendSender": 10,
+      "id": 1,
+      "message": "Olá tudo bem? Como vai?",
+      "sendDate": "2017-06-03"
+   },
+      {
+      "friendReceiver": 12,
+      "friendSender": 10,
+      "id": 2,
+      "message": "Oi, faz tempos que não nos vemos",
+      "sendDate": "2017-06-03"
+   }
+]
+```
+### Informação de uma Mensagem
+
+**Resource URL**
+
+`GET http://localhost:8080/api/v1/posts`
+
+**Parâmetros**
+
+  - **id** Obrigatório: Id usado para busca da Mensagem no banco de dados.
+
+**Exemplo de Requisição**
+
+`http://localhost:8080/api/v1/posts/2`
+
+**Exemplo de Resposta**
+```
+   {
+      "friendReceiver": 12,
+      "friendSender": 10,
+      "id": 2,
+      "message": "Oi, faz tempos que não nos vemos",
+      "sendDate": "2017-06-03"
+   }
+```
+### Criar uma Nova Mensagem
+
+**Resource URL**
+
+`POST http://localhost:8080/api/v1/posts`
+
+**Parâmetros**
+
+  - **message** Obrigatório: Texto da mensagem a ser enviada.
+
+  - **sendDate** Obrigatório: Data em que a mensagem é enviada.
+
+  - **friendSender** Obrigatório: Id do Amigo que está enviando a mensagem.
+
+  - **friendReceiver** Opcional: Id do Amigo que está recebendo a mensagem.
+
+**Exemplo de Requisição**
+
+```
+{
+   "message": "Oi, faz tempos que não nos vemos",
+   "sendDate": "2017-06-03",
+   "friendSender": "10",
+   "friendReceiver": "12"
+}
+```
+### Editar uma Mensagem
+
+**Resource URL**
+
+`PUT http://localhost:8080/api/v1/posts`
+
+**Parâmetros**
+
+  - **id** Obrigatório: Id usado para busca da Mensagem a ser editada.
+
+  - **message** Obrigatório: Texto da mensagem a ser enviada.
+
+  - **sendDate** Obrigatório: Data em que a mensagem é enviada.
+
+  - **friendSender** Obrigatório: Id do Amigo que está enviando a mensagem.
+
+  - **friendReceiver** Opcional: Id do Amigo que está recebendo a mensagem.
+
+**Exemplo de Requisição**
+
+```
+{
+   "id": "1",
+   "message": "Oi, faz tempos que não nos vemos",
+   "sendDate": "2017-06-03",
+   "friendSender": "10",
+   "friendReceiver": "12"
+}
+```
+### Excluir uma Mensagem
+
+**Resource URL**
+
+`DELETE http://localhost:8080/api/v1/posts`
+
+**Parâmetros**
+
+  - **id** Obrigatório: Id usado para busca da mensagem a ser deletada.
+
+**Exemplo de Requisição**
+
+`http://localhost:8080/api/v1/posts/2`
