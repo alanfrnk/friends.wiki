@@ -19,10 +19,35 @@ Utilizei os status code do protocolo HTTP, disponíveis no header de cada respon
 ## Friends
 Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 
-### Listagem de Amigos
+### Listagem de Todos os Amigos
 
-Resource URL
+**Resource URL**
 `GET http://localhost:8080/api/v1/friends`
 
+**Parâmetros**
+  - nenhum
 
+**Exemplo de Requisição**
+`http://localhost:8080/api/v1/friends``
 
+**Exemplo de Resposta**
+```
+[
+      {
+      "birthDate": "1900-01-01",
+      "email": "alanfrnk@gmail.com",
+      "id": 10,
+      "name": "Alan Frank",
+      "profileImage": "http://graph.facebook.com/1339571946121049/picture",
+      "profileLink": "https://www.facebook.com/1339571946121049"
+   },
+      {
+      "birthDate": "1900-01-01",
+      "email": "null",
+      "id": 11,
+      "name": "Michelle Rocha",
+      "profileImage": "http://graph.facebook.com/1398515030240646/picture",
+      "profileLink": "https://www.facebook.com/1398515030240646"
+   }
+]
+```
