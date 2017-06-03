@@ -61,9 +61,7 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 
 **Parâmetros**
 
-  - **id** Obrigatório.
-
-           id usado para busca do Amigo no banco de dados.
+  - **id** Obrigatório: Id usado para busca do Amigo no banco de dados.
 
 **Exemplo de Requisição**
 
@@ -87,8 +85,6 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 `POST http://localhost:8080/api/v1/friends`
 
 **Parâmetros**
-
-  - **id** Obrigatório: Id usado para busca do Amigo no banco de dados.
 
   - **name** Obrigatório: Nome do amigo.
 
@@ -135,6 +131,7 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 
 ```
 {
+   "id": "10",
    "email": "alanfrnk@gmail.com",
    "birthDate": "1900-01-01",
    "name": "Alan Teixeira",
@@ -142,3 +139,16 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
    "profileLink": "https://www.facebook.com/1339571946121049"
 }
 ```
+### Excluir um Amigo
+
+**Resource URL**
+
+`DELETE http://localhost:8080/api/v1/friends`
+
+**Parâmetros**
+
+  - **id** Obrigatório: Id usado para busca do Amigo no banco de dados.
+
+**Exemplo de Requisição**
+
+`http://localhost:8080/api/v1/friends/10`
