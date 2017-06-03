@@ -51,3 +51,26 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
    }
 ]
 ```
+### Listar um Amigo
+
+**Resource URL**
+`GET http://localhost:8080/api/v1/friends`
+
+**Parâmetros**
+  **- id** Obrigatório.
+           id usado para busca do Amigo no banco de dados.
+
+**Exemplo de Requisição**
+`http://localhost:8080/api/v1/friends/10``
+
+**Exemplo de Resposta**
+```
+   {
+      "birthDate": "1900-01-01",
+      "email": "alanfrnk@gmail.com",
+      "id": 10,
+      "name": "Alan Frank",
+      "profileImage": "http://graph.facebook.com/1339571946121049/picture",
+      "profileLink": "https://www.facebook.com/1339571946121049"
+   }
+```
