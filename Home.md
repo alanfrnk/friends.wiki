@@ -30,7 +30,7 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
 
 **Exemplo de Requisição**
 
-`http://localhost:8080/api/v1/friends``
+`http://localhost:8080/api/v1/friends`
 
 **Exemplo de Resposta**
 ```
@@ -53,7 +53,7 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
    }
 ]
 ```
-### Listar um Amigo
+### Informação de um Amigo
 
 **Resource URL**
 
@@ -79,4 +79,42 @@ Permite acessar a lista de amigos e incluir, editar ou deletar um registro.
       "profileImage": "http://graph.facebook.com/1339571946121049/picture",
       "profileLink": "https://www.facebook.com/1339571946121049"
    }
+```
+### Criar um Novo Amigo
+
+**Resource URL**
+
+`POST http://localhost:8080/api/v1/friends`
+
+**Parâmetros**
+
+  - **id** Obrigatório.
+
+           id usado para busca do Amigo no banco de dados.
+  - **name** Obrigatório.
+
+             Nome do amigo.
+  - **email** Opcional.
+
+              Email do amigo.
+  - **birthDate** Obrigatório.
+
+                  Data de nascimento do amigo.
+  - **profileLink** Opcional.
+             
+                    URL do perfil do Facebook do amigo.
+  - **profileImage** Opcional.
+             
+                    URL da foto do perfil do Facebook do amigo.
+
+**Exemplo de Requisição**
+
+```
+{
+   "email": "alanfrnk@gmail.com",
+   "birthDate": "1900-01-01",
+   "name": "Alan Teixeira",
+   "profileImage": "http://graph.facebook.com/1339571946121049/picture",
+   "profileLink": "https://www.facebook.com/1339571946121049"
+}
 ```
